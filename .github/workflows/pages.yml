@@ -60,7 +60,7 @@ jobs:
           force: false
       - name: Comment preview link
         if: github.event_name == 'pull_request'
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@v4
         with:
           message: |
             Preview: https://visruthsk.github.io/website-theme/pr/${{ github.event.pull_request.number }}/
@@ -85,7 +85,7 @@ jobs:
             git pull --rebase origin gh-pages
             git push origin HEAD:gh-pages
           fi
-      - uses: marocchino/sticky-pull-request-comment@v3
+      - uses: marocchino/sticky-pull-request-comment@v4
         with:
           hide: true
           hide_classify: OUTDATED
